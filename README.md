@@ -4,10 +4,10 @@
 
 Data scientist working on time series, machine learning, and measurement data from energy systems.
 
-📍 **Offenburg, Germany** &nbsp;·&nbsp; 📈 time series &nbsp;·&nbsp; 🤖 machine learning &nbsp;·&nbsp; ⚡ energy systems
+📍 **Pune, India** &nbsp;·&nbsp; 📈 time series &nbsp;·&nbsp; 🤖 machine learning &nbsp;·&nbsp; ⚡ energy systems
 
-- 🔬 Academic Researcher at the Institute for Sustainable Energy Systems (INES), Hochschule Offenburg
-- 📊 Data Scientist & Analyst (freelance) at Grydion, Berlin
+- 📊 Data Scientist & Analyst (freelance), working remotely at Grydion
+- 🔬 Previously Academic Researcher at the Institute for Sustainable Energy Systems (INES), Hochschule Offenburg
 - 🎓 MSc in Renewable Energy and Data Engineering, Hochschule Offenburg
 - 📑 IEEE GPECOM 2026 🇮🇹 Naples · IEEE AUPEC 2025 🇦🇺 Brisbane · IEEE ENERGYCON 2026 🇫🇷 Paris *(accepted)*
 - 🚗 Five years as a software engineer at Volkswagen Group Technology Solutions, Pune
